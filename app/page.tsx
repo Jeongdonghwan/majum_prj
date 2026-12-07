@@ -4,9 +4,53 @@ import { BRAND, DISCLAIMER } from '../lib/site';
 import { AREAS, PIGMENTS, PROFILE, ACADEMY_POINTS } from '../lib/content';
 import { GROUPS, PAGES, groupPath, pageEncodedPath, pageImage } from '../lib/compose';
 import { faqJsonLd, itemListJsonLd } from '../lib/jsonld';
-import { AreaList, Carousel, Cta, Head, JsonLd, Location, ReviewBars, ReviewMarquee, Steps } from '../components/Common';
+import { AreaList, Carousel, Cta, Head, JsonLd, Location, PostList, ReviewBars, ReviewMarquee, Steps } from '../components/Common';
+import { getPosts, postEncodedPath, postImage, blogMeta } from '../lib/blog';
 
-export const metadata: Metadata = { alternates: { canonical: '/', types: { 'application/rss+xml': [{ url: '/rss.xml', title: BRAND }] } } };
+// WEBBLOG=1(blog.maumsmp.co.kr) 빌드: 블로그 홈 메타·화면. 본 사이트 빌드는 아래 원래 메타 그대로
+const BLOG_TITLE = '광주·전주·순천·목포·여수 두피문신·SMP·헤어라인문신 | 마음에점을찍다';
+const BLOG_DESC = '광주·전주·순천·목포·여수·군산·익산·광양·나주 두피문신·SMP·헤어라인문신·두피타투·두피문신가격·정수리문신·탈모문신. 마음에점을찍다';
+const bm = blogMeta('blog-home', BLOG_TITLE);
+export const metadata: Metadata = process.env.WEBBLOG ? {
+  title: BLOG_TITLE, description: BLOG_DESC,
+  alternates: { canonical: '/', types: bm.rss },
+  openGraph: { type: 'website', siteName: BRAND, locale: 'ko_KR', title: BLOG_TITLE, description: BLOG_DESC, url: '/', images: bm.images },
+  twitter: { ...bm.twitter, title: BLOG_TITLE, description: BLOG_DESC },
+} : { alternates: { canonical: '/', types: { 'application/rss+xml': [{ url: '/rss.xml', title: BRAND }] } } };
+
+// 블로그 홈 = 메인 첫 화면 + 최신 블로그 20편. webblog_out.py 가 data-webblog-home 이 있는 index.html 만 남긴다
+function BlogHome() {
+  const posts = getPosts();
+  return (
+    <main data-webblog-home>
+      <JsonLd data={itemListJsonLd(posts.slice(0, 30).map((p) => ({ name: p.title, path: postEncodedPath(p), image: postImage(p) })))} />
+      <section className="hero">
+        <div className="wrap hero-grid">
+          <div className="hero-copy">
+            <h1 className="hero-title blog-h">
+              <span><i>{BRAND} 블로그,</i></span>
+              <span><i>묻기 전에 읽는 글</i></span>
+            </h1>
+            <p className="hero-lead">광주 서구 풍암동에서 두피문신(SMP)을 합니다. 부위별 시술, 가격이 갈리는 이유, 광주·전남·전북에서 오는 길을 글로 답합니다.</p>
+            <Cta />
+          </div>
+          <figure className="hero-figure">
+            <img src="/images/designer.webp" alt={`${BRAND} 대표 김채연 원장`} />
+            <figcaption>대표원장 김채연</figcaption>
+          </figure>
+        </div>
+      </section>
+      <section className="sec">
+        <div className="wrap">
+          <Head label="최신 블로그" title={<>최신 <em>블로그</em></>} sub={`${posts.length}편 · 새 글이 위에 옵니다.`} />
+          <PostList posts={posts.slice(0, 20)} />
+          <p data-reveal><Link href="/blog/" className="link">전체 글 보기</Link></p>
+        </div>
+      </section>
+    </main>
+  );
+}
+
 
 const FAQ = [
   { q: '비용이 얼마인가요?', a: '부위와 범위, 현재 상태에 따라 달라져 금액을 먼저 말씀드리지 않습니다. 사진이나 방문 상담으로 상태를 본 뒤 안내합니다.' },
@@ -16,6 +60,7 @@ const FAQ = [
 ];
 
 export default function Home() {
+  if (process.env.WEBBLOG) return <BlogHome />;
   const results = [
     { src: '/images/crown-1.webp', cap: '정수리' }, { src: '/images/part-1.webp', cap: '여성 가르마' },
     { src: '/images/shaved-1.webp', cap: '삭발 디자인' }, { src: '/images/scar-1.webp', cap: '화상 흉터 커버' },

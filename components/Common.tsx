@@ -2,6 +2,7 @@
 import Link from 'next/link';
 import { BRAND, CONTACT, BUSINESS, DISCLAIMER, REVIEWS, UPDATED, tel } from '../lib/site';
 import { AREAS, STEPS } from '../lib/content';
+import { postPath, postImage, type Post } from '../lib/blog';
 
 export const JsonLd = ({ data }: { data: object | object[] }) => (
   <>{(Array.isArray(data) ? data : [data]).map((d, i) => <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(d) }} />)}</>
@@ -30,6 +31,7 @@ export const Header = () => (
     <div className="wrap hd-in">
       <Link href="/" className="logo">{BRAND}</Link>
       <nav className="nav">
+        {process.env.WEBBLOG && <Link href="/blog/">전체 글</Link>}
         <Link href="/#results">사례</Link>
         <Link href="/#areas">부위</Link>
         <Link href="/#academy">아카데미</Link>
@@ -142,4 +144,22 @@ export const Location = ({ lead }: { lead?: string }) => (
     </div>
     <a className="link" href={CONTACT.place} target="_blank" rel="noopener noreferrer">네이버 지도에서 보기<Arrow /></a>
   </div>
+);
+
+// 블로그 글 목록(블로그 홈·/blog/) — 썸네일 + 번호·날짜 + 제목 + 설명. WEBBLOG 빌드에서만 쓰인다
+export const PostList = ({ posts }: { posts: Post[] }) => (
+  <ol className="post-list">
+    {posts.map((p, i) => (
+      <li key={p.slug} data-reveal>
+        <Link href={postPath(p)}>
+          <img src={postImage(p)} alt={p.title} loading="lazy" />
+          <span>
+            <small>{String(i + 1).padStart(2, '0')} · <time dateTime={p.date}>{p.date.replace(/-/g, '.')}</time></small>
+            <b>{p.title}</b>
+            <em>{p.description}</em>
+          </span>
+        </Link>
+      </li>
+    ))}
+  </ol>
 );

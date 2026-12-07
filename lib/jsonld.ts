@@ -36,6 +36,14 @@ export const serviceJsonLd = (o: { name: string; description: string; path: stri
   provider: { '@id': `${SITE_URL}/#business` }, dateModified: UPDATED,
 });
 
+// 블로그 글(BlogPosting) — 작성자·발행처는 업체(레이아웃의 BeautySalon @id)
+export const articleJsonLd = (o: { title: string; description: string; path: string; image: string; date: string }) => ({
+  '@context': 'https://schema.org',
+  '@type': 'BlogPosting',
+  headline: o.title, description: o.description, image: `${SITE_URL}${o.image}`, datePublished: o.date, dateModified: o.date, inLanguage: 'ko',
+  mainEntityOfPage: `${SITE_URL}${o.path}`, author: { '@type': 'Organization', '@id': `${SITE_URL}/#business`, name: BRAND }, publisher: { '@id': `${SITE_URL}/#business` },
+});
+
 // 캐러셀용 ItemList — path는 인코딩된 경로(pageEncodedPath). image(그 페이지 og 사진)는 필수 — 네이버 검색 결과 썸네일 카드 줄 조건
 export const itemListJsonLd = (items: { name: string; path: string; image?: string }[]) => ({
   '@context': 'https://schema.org',

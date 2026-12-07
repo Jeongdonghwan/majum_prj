@@ -298,3 +298,26 @@ figure.mask { margin: 0; border-radius: 24px; overflow: hidden; }
 .x-related a { display: block; padding: 10px 0; text-decoration: none; color: var(--ink-2); }
 .x-related a:hover { color: var(--wine); }
 @media (max-width: 900px) { .x-grid { grid-template-columns: 1fr; gap: 36px; } .x-side { position: static; } .x-sum { padding: 22px 18px; } .x-sum dl { grid-template-columns: 1fr; } .x-related { grid-template-columns: 1fr; } }
+
+/* 블로그(WEBBLOG=1 빌드, blog.maumsmp.co.kr) — 목록·글 */
+.hero-title.blog-h { font-size: clamp(1.6rem, 3.4vw, 2.6rem); }
+.hero-title.post-title { font-size: clamp(1.45rem, 2.6vw, 2.1rem); line-height: 1.35; }
+.post-by { margin: -14px 0 24px; font-size: .88rem; color: var(--muted); }
+.post-list { list-style: none; margin: 32px 0 40px; padding: 0; border-top: 2px solid var(--ink); }
+.post-list a { display: grid; grid-template-columns: 132px minmax(0, 1fr); gap: 22px; align-items: center; padding: 18px 0; border-bottom: 1px solid var(--line); text-decoration: none; color: var(--ink); transition: padding .3s var(--ease), background .25s; }
+.post-list a:hover { padding-left: 10px; background: var(--soft); }
+.post-list img { width: 132px; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 6px; }
+.post-list span { display: grid; gap: 4px; }
+.post-list small { font-size: .8rem; color: var(--wine); font-variant-numeric: tabular-nums; }
+.post-list b { font-size: 1.08rem; letter-spacing: -.02em; line-height: 1.45; }
+.post-list em { font-style: normal; color: var(--muted); font-size: .92rem; }
+@media (max-width: 560px) { .post-list a { grid-template-columns: 92px minmax(0, 1fr); gap: 14px; } .post-list img { width: 92px; } .post-list em { display: none; } }
+.x-article.post h2 { display: block; }
+.x-article ul { margin: 0 0 16px; padding-left: 1.2em; color: var(--ink-2); line-height: 1.85; }
+.post-fig { margin: 8px 0 22px; }
+.post-fig img { width: 100%; max-height: 560px; object-fit: cover; border-radius: 6px; }
+.post-fig figcaption { margin-top: 8px; font-size: .84rem; color: var(--muted); }
+.post-table { overflow-x: auto; margin: 4px 0 20px; }
+.post-table table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+.post-table th, .post-table td { border-bottom: 1px solid var(--line); padding: 10px 12px; text-align: left; vertical-align: top; }
+.post-table th { background: var(--soft); font-weight: 700; border-top: 2px solid var(--ink); white-space: nowrap; }

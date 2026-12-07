@@ -2,3 +2,6 @@ node_modules
 .next
 out
 .lastmod.json
+
+# 블로그 og 카드(scripts/make_og.py, 빌드 때 생성)
+public/og/

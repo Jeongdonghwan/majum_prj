@@ -8,7 +8,7 @@ import { JsonLd, Location } from '../../../components/Common';
 
 export const dynamicParams = false;
 export function generateStaticParams() {
-  return [...GROUPS.keys()].map((g) => ({ g: g.replace(/ /g, '-') }));
+  return [...GROUPS.keys()].slice(0, process.env.WEBBLOG ? 1 : undefined).map((g) => ({ g: g.replace(/ /g, '-') })); // WEBBLOG=1 빌드는 1쪽만
 }
 
 const meta = (g: string) => ({

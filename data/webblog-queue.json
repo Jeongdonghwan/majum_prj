@@ -1410,5 +1410,485 @@
   ],
   "batch": 5,
   "date": "2026-12-22"
+ },
+ {
+  "keyword": "두피문신 가격",
+  "volume": 2450,
+  "region": "화순",
+  "track": "클릭",
+  "title": "화순 두피문신 가격 금액을 먼저 묻는 분께 상담에서 먼저 보는 것",
+  "description": "화순 두피문신 가격은 부위 넓이, 남은 모발, 이전 시술 여부를 보고 정합니다. 화순에서 광주 풍암동 본점까지 너릿재터널로 약 30분입니다.",
+  "slug": "두피문신-가격",
+  "angle": "두피문신 가격은 보고 나서 말씀드립니다",
+  "facts": "lib/site.ts·lib/content.ts(STEPS·PIGMENTS·AREAS·ACADEMY_POINTS) / data/regions-jeolla.json 화순 / 리뷰 수치 lib/site.ts REVIEWS",
+  "links": {
+   "site": [
+    "광주-두피문신"
+   ],
+   "blog": [
+    "광주-두피문신-가격",
+    "정수리-두피문신-가격",
+    "헤어라인문신-가격",
+    "SMP"
+   ]
+  },
+  "photos": [
+   "/images/crown-2.webp"
+  ],
+  "batch": 6,
+  "date": "2026-12-23"
+ },
+ {
+  "keyword": "SMP 두피문신",
+  "volume": 1700,
+  "region": "담양",
+  "track": "노출",
+  "title": "담양 SMP 두피문신 한 번에 진하게 넣지 않고 나눠 올리는 이유",
+  "description": "담양 SMP 두피문신은 두피 1~2mm 깊이에 얕게 넣고 자리 잡은 뒤 보강합니다. 담양에서 광주 본점까지 담양고속도로로 약 30분입니다.",
+  "slug": "SMP-두피문신",
+  "angle": "SMP 두피문신은 얕게 넣고 나중에 확인합니다",
+  "facts": "lib/site.ts·lib/content.ts(STEPS·PIGMENTS·AREAS·ACADEMY_POINTS) / data/regions-jeolla.json 담양 / 리뷰 수치 lib/site.ts REVIEWS",
+  "links": {
+   "site": [
+    "광주-두피문신"
+   ],
+   "blog": [
+    "SMP",
+    "두피타투",
+    "광주-두피문신"
+   ]
+  },
+  "photos": [
+   "/images/crown-3.webp"
+  ],
+  "batch": 6,
+  "date": "2026-12-24"
+ },
+ {
+  "keyword": "광주 SMP",
+  "volume": 350,
+  "region": "광주",
+  "track": "클릭",
+  "title": "광주 SMP 문의하기 전에 정리해 두면 상담이 빨라지는 것 다섯 가지",
+  "description": "광주 SMP는 원하는 부위, 머리 길이, 이전 시술을 정리해 문의하면 빠릅니다. 풍암동 본점은 광주 시내 어디서든 20~30분 거리입니다.",
+  "slug": "광주-SMP",
+  "angle": "광주 SMP 상담은 이 다섯 가지만 정리하면 됩니다",
+  "facts": "lib/site.ts·lib/content.ts(STEPS·PIGMENTS·AREAS·ACADEMY_POINTS) / data/regions-jeolla.json 광주 / 리뷰 수치 lib/site.ts REVIEWS",
+  "links": {
+   "site": [
+    "광주-SMP"
+   ],
+   "blog": [
+    "광주-두피문신",
+    "SMP-가격",
+    "광주-두피문신-학원"
+   ]
+  },
+  "photos": [
+   "/images/crown-1.webp"
+  ],
+  "batch": 6,
+  "date": "2026-12-25"
+ },
+ {
+  "keyword": "정수리문신",
+  "volume": 320,
+  "region": "광주 북구",
+  "track": "클릭",
+  "title": "광주 북구 정수리문신 가마 주변 점 방향을 어떻게 잡는지 알아본다",
+  "description": "광주 북구 정수리문신은 가마 방향과 남은 모발 굵기를 보고 점 방향을 잡습니다. 전남대·첨단에서 풍암동 본점까지 25~30분입니다.",
+  "slug": "정수리문신",
+  "angle": "정수리문신은 가마를 먼저 봅니다",
+  "facts": "lib/site.ts·lib/content.ts(STEPS·PIGMENTS·AREAS·ACADEMY_POINTS) / data/regions-jeolla.json 광주 / 리뷰 수치 lib/site.ts REVIEWS",
+  "links": {
+   "site": [
+    "광주-정수리문신"
+   ],
+   "blog": [
+    "정수리-두피문신",
+    "정수리-두피문신-가격",
+    "광주-두피문신"
+   ]
+  },
+  "photos": [
+   "/images/crown-4.webp"
+  ],
+  "batch": 6,
+  "date": "2026-12-26"
+ },
+ {
+  "keyword": "두피 SMP",
+  "volume": 260,
+  "region": "나주",
+  "track": "노출",
+  "title": "나주 두피 SMP로 가릴 수 있는 부위 아홉 가지와 부위마다 다른 기준",
+  "description": "나주 두피 SMP는 정수리·헤어라인·M자·삭발·가르마·흉터 등 아홉 부위에 쓰입니다. 나주에서 광주 본점까지 국도1호선으로 30~40분입니다.",
+  "slug": "두피-SMP",
+  "angle": "두피 SMP는 어디에 하는 시술인가",
+  "facts": "lib/site.ts·lib/content.ts(STEPS·PIGMENTS·AREAS·ACADEMY_POINTS) / data/regions-jeolla.json 나주 / 리뷰 수치 lib/site.ts REVIEWS",
+  "links": {
+   "site": [
+    "나주-두피문신"
+   ],
+   "blog": [
+    "헤어라인문신",
+    "흉터-두피문신",
+    "여성-두피문신",
+    "SMP"
+   ]
+  },
+  "photos": [
+   "/images/part-1.webp"
+  ],
+  "batch": 6,
+  "date": "2026-12-27"
+ },
+ {
+  "keyword": "두피문신 색소",
+  "volume": 180,
+  "region": "광양",
+  "track": "노출",
+  "title": "광양 두피문신 색소 모발 색에 맞는 블랙을 고르는 법",
+  "description": "광양 두피문신 색소는 모발이 짙으면 ORIGINAL BLACK, 옅으면 SOFT BLACK입니다. 광주 본점까지 약 1시간 20분입니다.",
+  "slug": "두피문신-색소",
+  "angle": "두피문신 색소는 두 가지 블랙으로 나눕니다",
+  "facts": "lib/site.ts·lib/content.ts(STEPS·PIGMENTS·AREAS·ACADEMY_POINTS) / data/regions-jeolla.json 광양 / 리뷰 수치 lib/site.ts REVIEWS",
+  "links": {
+   "site": [],
+   "blog": [
+    "광양-두피문신",
+    "두피문신-제거",
+    "광주-두피문신"
+   ]
+  },
+  "photos": [
+   "/images/pigment.webp"
+  ],
+  "batch": 6,
+  "date": "2026-12-28"
+ },
+ {
+  "keyword": "가르마문신",
+  "volume": 150,
+  "region": "광주 남구",
+  "track": "노출",
+  "title": "광주 남구 가르마문신 가르마 선이 넓어 보일 때 먼저 확인할 네 가지",
+  "description": "광주 남구 가르마문신은 가르마 방향과 모발 색을 보고 선 주변 밀도를 보강합니다. 봉선·진월에서 풍암동 본점까지 10~15분입니다.",
+  "slug": "가르마문신",
+  "angle": "가르마문신은 선 주변 밀도를 채우는 일입니다",
+  "facts": "lib/site.ts·lib/content.ts(STEPS·PIGMENTS·AREAS·ACADEMY_POINTS) / data/regions-jeolla.json 광주 / 리뷰 수치 lib/site.ts REVIEWS",
+  "links": {
+   "site": [
+    "광주-가르마문신"
+   ],
+   "blog": [
+    "여성-두피문신",
+    "정수리-두피문신"
+   ]
+  },
+  "photos": [
+   "/images/part-2.webp"
+  ],
+  "batch": 6,
+  "date": "2026-12-29"
+ },
+ {
+  "keyword": "삭발 두피문신",
+  "volume": 80,
+  "region": "영암",
+  "track": "노출",
+  "title": "영암 삭발 두피문신 머리를 밀고 가야 하는지와 짧은 머리 유지 기준",
+  "description": "영암 삭발 두피문신은 짧게 민 머리에 모근 점을 넣는 시술입니다. 영암에서 광주 본점까지 국도13호선·남해고속도로로 약 50분입니다.",
+  "slug": "삭발-두피문신",
+  "angle": "삭발 두피문신은 막 자른 듯한 모습을 만듭니다",
+  "facts": "lib/site.ts·lib/content.ts(STEPS·PIGMENTS·AREAS·ACADEMY_POINTS) / data/regions-jeolla.json 영암 / 리뷰 수치 lib/site.ts REVIEWS",
+  "links": {
+   "site": [
+    "광주-삭발두피문신"
+   ],
+   "blog": [
+    "대머리문신",
+    "헤어타투"
+   ]
+  },
+  "photos": [
+   "/images/shaved-1.webp"
+  ],
+  "batch": 6,
+  "date": "2026-12-30"
+ },
+ {
+  "keyword": "두피문신 통증",
+  "volume": 80,
+  "region": "함평",
+  "track": "노출",
+  "title": "함평 두피문신 통증 걱정될 때 시술 전에 미리 말해 두면 좋은 것",
+  "description": "함평 두피문신 통증은 개인차가 있어 상담에서 걱정되는 부위를 먼저 말씀해 주세요. 함평에서 광주 본점까지 무안광주고속도로로 약 40분입니다.",
+  "slug": "두피문신-통증",
+  "angle": "두피문신 통증은 사람마다 다릅니다",
+  "facts": "lib/site.ts·lib/content.ts(STEPS·PIGMENTS·AREAS·ACADEMY_POINTS) / data/regions-jeolla.json 함평 / 리뷰 수치 lib/site.ts REVIEWS",
+  "links": {
+   "site": [
+    "광주-두피문신통증"
+   ],
+   "blog": [
+    "광주-두피문신",
+    "두피문신"
+   ]
+  },
+  "photos": [
+   "/images/crown-3.webp"
+  ],
+  "batch": 6,
+  "date": "2026-12-31"
+ },
+ {
+  "keyword": "SMP 부작용",
+  "volume": 15,
+  "region": "장성",
+  "track": "노출",
+  "title": "장성 SMP 부작용 걱정될 때 시술 전 확인할 것과 시술 뒤 살필 것",
+  "description": "장성 SMP 부작용이 걱정되면 위생과 소독, 두피 상태, 관리 안내부터 확인하세요. 장성에서 광주 본점까지 호남고속도로로 약 30분입니다.",
+  "slug": "SMP-부작용",
+  "angle": "SMP 부작용은 시술 전 확인으로 줄일 수 있는 부분이 있습니다",
+  "facts": "lib/site.ts·lib/content.ts(STEPS·PIGMENTS·AREAS·ACADEMY_POINTS) / data/regions-jeolla.json 장성 / 리뷰 수치 lib/site.ts REVIEWS",
+  "links": {
+   "site": [],
+   "blog": [
+    "두피문신-제거",
+    "두피문신-후기",
+    "광주-두피문신"
+   ]
+  },
+  "photos": [
+   "/images/part-3.webp"
+  ],
+  "batch": 6,
+  "date": "2027-01-01"
+ },
+ {
+  "keyword": "이마문신",
+  "volume": 120,
+  "region": "광주 서구",
+  "track": "노출",
+  "title": "광주 서구 이마문신 이마가 넓어 보일 때 라인으로 해결할 수 있는 범위",
+  "description": "광주 서구 이마문신은 이마를 줄이는 것이 아니라 헤어라인 높이를 얼굴 비율에 맞춰 그리는 시술입니다. 풍암동 본점은 상무지구에서 10분입니다.",
+  "slug": "이마문신",
+  "angle": "이마문신은 이마 라인을 얼굴 비율에 맞추는 일입니다",
+  "facts": "lib/site.ts·lib/content.ts(STEPS·PIGMENTS·AREAS·ACADEMY_POINTS) / data/regions-jeolla.json 광주 / 리뷰 수치 lib/site.ts REVIEWS",
+  "links": {
+   "site": [
+    "광주-서구-두피문신"
+   ],
+   "blog": [
+    "남자-헤어라인문신",
+    "군산-헤어라인문신"
+   ]
+  },
+  "photos": [
+   "/images/hairline-1.webp"
+  ],
+  "batch": 6,
+  "date": "2027-01-02"
+ },
+ {
+  "keyword": "두피문신 샴푸",
+  "volume": 45,
+  "region": "광산구",
+  "track": "노출",
+  "title": "광산구 두피문신 샴푸 시술 뒤 머리 감는 법은 안내받은 대로 지킵니다",
+  "description": "광산구 두피문신 샴푸는 시술 뒤 관리 안내에 맞춰 감는 것이 기본입니다. 수완·첨단에서 풍암동 본점까지 30분, 송정역에서는 20분입니다.",
+  "slug": "두피문신-샴푸",
+  "angle": "시술 뒤 샴푸는 관리 안내를 그대로 따르세요",
+  "facts": "lib/site.ts·lib/content.ts(STEPS·PIGMENTS·AREAS·ACADEMY_POINTS) / data/regions-jeolla.json 광산구 / 리뷰 수치 lib/site.ts REVIEWS",
+  "links": {
+   "site": [],
+   "blog": [
+    "두피문신-주의사항",
+    "두피문신-후기",
+    "광주-두피문신",
+    "수완지구-두피문신"
+   ]
+  },
+  "photos": [
+   "/images/crown-2.webp"
+  ],
+  "batch": 6,
+  "date": "2027-01-03"
+ },
+ {
+  "keyword": "두피문신 유지기간",
+  "volume": 40,
+  "region": "순창",
+  "track": "노출",
+  "title": "순창 두피문신 유지기간 색이 옅어지는 것과 번지는 것을 구분하는 법",
+  "description": "순창 두피문신 유지기간은 개인차가 커서 숫자로 약속하지 않습니다. 옅어짐과 번짐을 구분하는 법입니다. 순창에서 광주까지 약 50분입니다.",
+  "slug": "두피문신-유지기간",
+  "angle": "유지기간은 숫자로 약속하지 않습니다",
+  "facts": "lib/site.ts·lib/content.ts(STEPS·PIGMENTS·AREAS·ACADEMY_POINTS) / data/regions-jeolla.json 순창 / 리뷰 수치 lib/site.ts REVIEWS",
+  "links": {
+   "site": [],
+   "blog": [
+    "두피-반영구",
+    "두피문신-제거",
+    "두피문신-샴푸"
+   ]
+  },
+  "photos": [
+   "/images/hairline-3.webp"
+  ],
+  "batch": 6,
+  "date": "2027-01-04"
+ },
+ {
+  "keyword": "헤어문신",
+  "volume": 160,
+  "region": "광주 동구",
+  "track": "노출",
+  "title": "광주 동구 헤어문신 불리는 이름이 달라도 시술은 세 가지로 나뉩니다",
+  "description": "광주 동구 헤어문신은 정수리 SMP, 헤어라인, 흉터 커버로 나뉩니다. 충장로·금남로에서 제2순환로로 풍암동 본점까지 15~20분입니다.",
+  "slug": "헤어문신",
+  "angle": "헤어문신은 어느 시술을 말하는지부터 나눕니다",
+  "facts": "lib/site.ts·lib/content.ts(STEPS·PIGMENTS·AREAS·ACADEMY_POINTS) / data/regions-jeolla.json 광주 / 리뷰 수치 lib/site.ts REVIEWS",
+  "links": {
+   "site": [
+    "광주-두피문신"
+   ],
+   "blog": [
+    "머리문신",
+    "헤어타투",
+    "헤어라인문신"
+   ]
+  },
+  "photos": [
+   "/images/hairline-4.webp"
+  ],
+  "batch": 6,
+  "date": "2027-01-05"
+ },
+ {
+  "keyword": "두피문신 주의사항",
+  "volume": 25,
+  "region": "정읍",
+  "track": "노출",
+  "title": "정읍 두피문신 주의사항 시술 전날과 당일에 챙길 것을 순서대로",
+  "description": "정읍 두피문신 주의사항은 두피 상태 확인, 머리 길이, 일정 여유부터 챙기면 됩니다. 정읍에서 광주 본점까지 호남고속도로로 약 50분입니다.",
+  "slug": "두피문신-주의사항",
+  "angle": "두피문신 주의사항은 시술 전에 세 가지만 챙기세요",
+  "facts": "lib/site.ts·lib/content.ts(STEPS·PIGMENTS·AREAS·ACADEMY_POINTS) / data/regions-jeolla.json 정읍 / 리뷰 수치 lib/site.ts REVIEWS",
+  "links": {
+   "site": [
+    "광주-두피문신주의사항"
+   ],
+   "blog": [
+    "두피문신-샴푸",
+    "두피문신-통증",
+    "광주-두피문신"
+   ]
+  },
+  "photos": [
+   "/images/premium.webp"
+  ],
+  "batch": 6,
+  "date": "2027-01-06"
+ },
+ {
+  "keyword": "SMP 시술",
+  "volume": 25,
+  "region": "무안",
+  "track": "노출",
+  "title": "무안 SMP 시술 당일 도착부터 관리 안내까지 하루 흐름은 어떻게 될까",
+  "description": "무안 SMP 시술 당일은 상담, 두피 확인, 디자인, 시술, 관리 안내 순입니다. 무안에서 광주 본점까지 무안광주고속도로로 약 50분입니다.",
+  "slug": "SMP-시술",
+  "angle": "SMP 시술 당일은 이 순서로 흘러갑니다",
+  "facts": "lib/site.ts·lib/content.ts(STEPS·PIGMENTS·AREAS·ACADEMY_POINTS) / data/regions-jeolla.json 무안 / 리뷰 수치 lib/site.ts REVIEWS",
+  "links": {
+   "site": [],
+   "blog": [
+    "남악-두피문신",
+    "광주-두피문신",
+    "SMP"
+   ]
+  },
+  "photos": [
+   "/images/hairline-2.webp"
+  ],
+  "batch": 6,
+  "date": "2027-01-07"
+ },
+ {
+  "keyword": "구레나룻문신",
+  "volume": 15,
+  "region": "순천",
+  "track": "노출",
+  "title": "순천 구레나룻문신 짧은 머리에서 귀 옆 라인이 정돈되어 보이게 하는 법",
+  "description": "순천 구레나룻문신은 귀 주변 라인과 옆머리 결을 보고 라인을 다듬습니다. 순천에서 광주 본점까지 남해고속도로로 약 1시간 10분입니다.",
+  "slug": "구레나룻문신",
+  "angle": "구레나룻문신은 귀 옆 라인을 정돈하는 시술입니다",
+  "facts": "lib/site.ts·lib/content.ts(STEPS·PIGMENTS·AREAS·ACADEMY_POINTS) / data/regions-jeolla.json 순천 / 리뷰 수치 lib/site.ts REVIEWS",
+  "links": {
+   "site": [
+    "순천-두피문신"
+   ],
+   "blog": [
+    "순천-두피문신",
+    "순천-헤어라인문신",
+    "광주-두피문신"
+   ]
+  },
+  "photos": [
+   "/images/side-1.webp"
+  ],
+  "batch": 6,
+  "date": "2027-01-08"
+ },
+ {
+  "keyword": "원형탈모문신",
+  "volume": 15,
+  "region": "고창",
+  "track": "노출",
+  "title": "고창 원형탈모문신 둥글게 비어 보이는 자리를 커버하기 전에 확인할 것",
+  "description": "고창 원형탈모문신은 부위 크기와 현재 진행 상태를 먼저 확인하고 커버 여부를 정합니다. 고창에서 광주 본점까지 서해안고속도로로 약 50분입니다.",
+  "slug": "원형탈모문신",
+  "angle": "원형탈모문신은 진행 상태를 먼저 봅니다",
+  "facts": "lib/site.ts·lib/content.ts(STEPS·PIGMENTS·AREAS·ACADEMY_POINTS) / data/regions-jeolla.json 고창 / 리뷰 수치 lib/site.ts REVIEWS",
+  "links": {
+   "site": [],
+   "blog": [
+    "탈모-두피문신",
+    "흉터-두피문신",
+    "탈모문신"
+   ]
+  },
+  "photos": [
+   "/images/scar-3.webp"
+  ],
+  "batch": 6,
+  "date": "2027-01-09"
+ },
+ {
+  "keyword": "앞머리문신",
+  "volume": 25,
+  "region": "곡성",
+  "track": "노출",
+  "title": "곡성 앞머리문신 이마 앞쪽이 비어 보일 때 라인과 밀도 중 무엇부터",
+  "description": "곡성 앞머리문신은 이마 라인과 앞머리 밀도 중 어디가 비었는지 먼저 봅니다. 곡성에서 광주 본점까지 호남고속도로 곡성IC에서 약 50분입니다.",
+  "slug": "앞머리문신",
+  "angle": "앞머리문신은 라인과 밀도 중 어디가 문제인지부터 봅니다",
+  "facts": "lib/site.ts·lib/content.ts(STEPS·PIGMENTS·AREAS·ACADEMY_POINTS) / data/regions-jeolla.json 곡성 / 리뷰 수치 lib/site.ts REVIEWS",
+  "links": {
+   "site": [],
+   "blog": [
+    "남자-헤어라인문신",
+    "목포-헤어라인문신",
+    "광주-헤어라인문신",
+    "이마문신"
+   ]
+  },
+  "photos": [
+   "/images/hairline-1.webp"
+  ],
+  "batch": 6,
+  "date": "2027-01-10"
  }
 ]
